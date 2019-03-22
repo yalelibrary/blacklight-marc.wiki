@@ -2,18 +2,16 @@ Developing the gem locally is a somewhat convoluted process due to the need to p
 
 1. Check out `blacklight-marc` gem from our repo into your local filesystem:<br />
    `git clone git@github.com:yalelibrary/blacklight-marc.git`
-2. You'll need to `cd` into the project folder to run the `vagrant` commands since they're associated with specific machines.
-3. Install vagrant scp for copying files back and forth:<br />
-   `vagrant plugin install vagrant-scp`
-4. Copy repo file path to vagrant box:<br />
-   `vagrant scp /home/<username>/code/blacklight-marc default:/home/vagrant`
-5. SSH into Vagrant:<br />
+2. You'll want to setup synchronization so your `blacklight-marc` gem synchronizes with the Vagrant box, which we will then configure to point to the local path so you can test development changes before committing.
+     * Edit your `Vagrantfile` where it sets up synchronized folders:<br />
+     `"config.vm.synced_folder "/local/folder/where/you/cloned/blacklight" "/home/vagrant/blacklight-marc-6.2.0"`
+3. SSH into Vagrant:<br />
    `vagrant ssh`
-6. CD into `search-frontend` project path:<br />
+4. CD into `search-frontend` project path:<br />
    `cd search-frontend`
-7. Use `bundle config` to point to local version of files on Vagrant box:<br />
+5. Use `bundle config` to point to local version of files on Vagrant box:<br />
    `bundle config local.blacklight-marc /home/vagrant/blacklight-marc`
-8. Run `bundle install` to make sure it points to right location
+6. Run `bundle install` to make sure it points to right location
 
 You can now use that to develop the Gem. Unfortunately it is not in your synchronized folder. So you could in theory put it somewhere like `/home/vagrant/search-frontend/lib???` or something but I'm not sure what makes sense.
 
