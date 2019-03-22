@@ -13,10 +13,14 @@ Developing the gem locally is a somewhat convoluted process due to the need to p
    `cd search-frontend`
 7. Use `bundle config` to point to local version of the Vagrant-synced folder from earlier:<br />
    `bundle config local.blacklight-marc /home/vagrant/blacklight-marc-6.2.0`
-8. Run `bundle install` to make sure it points to right location
-9. Once you're done debugging/testing, you'll want to disable the `bundle config` so it points to the proper location:<br />
+8. You need to point your `Gemfile` to the remote repo and then whatever git branch you're using locally:
+   `gem 'blacklight-marc', github: 'yalelibrary/blacklight-marc', branch: 'feature_branch'`
+9. Run `bundle install` to make sure it points to right location
+10. Once you're done debugging/testing, you'll want to disable the `bundle config` so it points to the proper location:<br />
    `bundle config --delete local.blacklight-marc`
-10. Finally, point your Gemfile to the branch to verify that it works as expected:<br />
+11. Finally, point your Gemfile to the branch to verify that it works as expected:<br />
     `gem 'blacklight-marc', github: 'yalelibrary/blacklight-marc', branch: 'your-feature-branch'
 
 Once you've tested it, you should be okay to do a pull request back to the `test` branch for code review.
+
+Documentation for how to use the bundle config was taken from here: https://rossta.net/blog/how-to-specify-local-ruby-gems-in-your-gemfile.html
