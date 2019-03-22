@@ -4,7 +4,7 @@ Developing the gem locally is a somewhat convoluted process due to the need to p
    `git clone git@github.com:yalelibrary/blacklight-marc.git`
 2. You'll want to setup synchronization so your `blacklight-marc` gem synchronizes with the Vagrant box, which we will then configure to point to the local path so you can test development changes before committing.
 3. Edit your `Vagrantfile` where it sets up synchronized folders:<br />
-     `"config.vm.synced_folder "/local/folder/where/you/cloned/blacklight" "/home/vagrant/blacklight-marc-6.2.0"`
+     `config.vm.synced_folder "/local/folder/where/you/cloned/blacklight" "/home/vagrant/blacklight-marc-6.2.0"`
 4. SSH into Vagrant:<br />
    `vagrant ssh`
 5. CD into `search-frontend` project path:<br />
