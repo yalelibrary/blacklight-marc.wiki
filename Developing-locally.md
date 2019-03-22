@@ -9,8 +9,8 @@ Developing the gem locally is a somewhat convoluted process due to the need to p
    `vagrant ssh`
 5. CD into `search-frontend` project path:<br />
    `cd search-frontend`
-6. Use `bundle config` to point to local version of files on Vagrant box:<br />
-   `bundle config local.blacklight-marc /home/vagrant/blacklight-marc`
+6. Use `bundle config` to point to local version of the Vagrant-synced folder from earlier:<br />
+   `bundle config local.blacklight-marc /home/vagrant/blacklight-marc-6.2.0`
 7. Run `bundle install` to make sure it points to right location
 8. Once you're done debugging/testing, you'll want to disable the `bundle config` so it points to the proper location:<br />
    `bundle config --delete local.blacklight-marc`
