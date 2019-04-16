@@ -1,4 +1,7 @@
-### The Change is to fix issue #2 allowing export multiple RefWorks records in MARC format and direct import using implement form submit.
+### The Change is to fix issue #2 
+  To:
+    1. allow export multiple RefWorks records or single record in MARC format
+    2. direct import using implement form post
 
     Changes are in QuickSearch (yalelibrary/search-frontend#676) and Blacklight-marc gem. 
     
@@ -30,6 +33,7 @@
        render_refworks_texts(@documents) is the content of merged RefWorks marc records. It is the textarea of the form.
 
 **How it works with QuickSearch**
+
      1. route.rb
        add: get "catalog/refworks", :as => "refworks_catalog"
 
