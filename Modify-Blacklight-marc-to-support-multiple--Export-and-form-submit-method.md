@@ -1,7 +1,7 @@
 ### The Change is to fix issue #2 
   To:
-    1.   allow export multiple RefWorks records or single record in MARC format
-    2.   direct import using implement form post
+    * allow export multiple RefWorks records or single record in MARC format
+    * direct import using implement form post
 
     Changes are in QuickSearch (yalelibrary/search-frontend#676) and Blacklight-marc gem. 
     
