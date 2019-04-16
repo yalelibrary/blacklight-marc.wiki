@@ -18,15 +18,15 @@
         to grap a bunch of refworks_marc_txt
       in add_show_tools_partial(:refworks, if: :render_refworks_action?, modal: false, path: :single_refworks_catalog_path, define_method: false) allows to render to merged file
 
-    3. lib/blacklight/marc/routes.rb
+     3. lib/blacklight/marc/routes.rb
       config the path: get "catalog/refworks", :as => "refworks_solr_document"
 
-    4. lib/blacklight/marc/engine.rb
+     4. lib/blacklight/marc/engine.rb
       Mime::Type.register_alias "text/html", :refworks_marc_txt
       change the type from "text/plain" to "text/html" to allow the use html in view file 
       Mime::Type.register_alias "text/html", :refworks_marc_txt'
 
-    5. add view file: app/views/catalog/refworks.refworks_marc_txt.erb
+     5. add view file: app/views/catalog/refworks.refworks_marc_txt.erb
        To generate [form post](http://www.refworks.com/DirectExport.htm#DEFormPost), a view file was created. 
        window.onload is implement to allow automatically submit the form. With javascript, 
        http://localhost:3000/catalog/refworks.refworks_marc_txt?id[]=11842948&id[]=12014937 will direct to 
@@ -43,9 +43,9 @@
      2. application_controller.rb
       add: fullpath =~ //catalog/.*.refworks/ or
 
-    3 views/saved_lists/_list_action_widget.html.haml or views/catalog/_selections_widget.html.haml add:
+     3. views/saved_lists/_list_action_widget.html.haml or views/catalog/_selections_widget.html.haml add:
      app/views/_formats/clio/_catalog_show_toolbar.html.haml 
      add: link and javascript function to render 
 
-    4. saved_lists.js.coffee
+     4. saved_lists.js.coffee
     add appendIdToUrl to get a single RefWorks URL which is different from the multiple RefWorks URL.
