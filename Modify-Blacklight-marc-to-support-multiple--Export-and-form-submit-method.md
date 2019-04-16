@@ -8,6 +8,7 @@
     Changes are in QuickSearch (yalelibrary/search-frontend#676) and Blacklight-marc gem. 
     
 **This instruction focuses on the changes in the blacklight-marc Gem. **
+
     1. app/helpers/blacklight_marc_helper.rb
      add function: single_refworks_catalog_path opts = {}
          to merge multiple refworks_marc_txt records into one file
