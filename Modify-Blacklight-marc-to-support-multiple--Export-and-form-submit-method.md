@@ -6,6 +6,7 @@
 
     2.  Direct import using implement form post
 
+
     Changes are in QuickSearch (yalelibrary/search-frontend#676) and Blacklight-marc gem. 
     
 **This instruction focuses on the changes in the blacklight-marc Gem. **
