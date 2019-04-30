@@ -1,4 +1,4 @@
-### Update v.1
+### Update 1
 May 1, 2019
 
 jlevinson
